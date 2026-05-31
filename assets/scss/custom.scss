@@ -1,0 +1,21 @@
+// ===================== Namic brand =====================
+// Accent: Shimmering Azure. The theme has no native "accent"
+// slot, so it is wired in here. $color-primary / $color-secondary
+// are defined in style.scss before this file is imported.
+$brand-accent: #4cc9f0; // Shimmering Azure
+
+// Selection highlight uses a soft accent tint.
+::selection {
+  background: rgba($brand-accent, 0.25);
+}
+
+// Links settle on the Deep Sea Blue primary and lift to the
+// Electric Cobalt secondary on hover, with an Azure underline accent.
+a {
+  transition: color 0.2s ease;
+
+  &:hover {
+    color: $color-secondary;
+    text-decoration-color: $brand-accent;
+  }
+}
