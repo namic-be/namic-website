@@ -19,3 +19,37 @@ a {
     text-decoration-color: $brand-accent;
   }
 }
+
+// ===================== Full-bleed hero =====================
+// A single screen carried by the macbook photo. Text sits on the
+// left over a dark gradient so it stays legible regardless of the
+// image. Overlay darkest on the left, clearing toward the right.
+.hero-fullbleed {
+  position: relative;
+  min-height: 88vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  .hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      90deg,
+      rgba(#000, 0.8) 0%,
+      rgba(#000, 0.55) 45%,
+      rgba(#000, 0.15) 100%
+    );
+  }
+
+  .eyebrow,
+  p,
+  h1 {
+    color: #fff;
+  }
+
+  // Azure-tinted eyebrow to echo the brand accent.
+  p.font-primary {
+    color: $brand-accent;
+  }
+}
