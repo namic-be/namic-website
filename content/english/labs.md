@@ -16,4 +16,4 @@ Consulting pays the bills, but Namic is also where my own ideas get built. Labs 
 
 ---
 
-More experiments are in the works. If something here sparks an idea — or you want to build something together — [get in touch](mailto:rafael.aubert@namic.be).
+More experiments are in the works. If something here sparks an idea — or you want to build something together — [get in touch](mailto:info@namic.be).

@@ -24,4 +24,4 @@ Sometimes you need one person who can take an idea and make it real — design, 
 
 ---
 
-Not sure which of these fits? Describe the problem and I'll tell you honestly whether I'm the right person for it — [rafael.aubert@namic.be](mailto:rafael.aubert@namic.be).
+Not sure which of these fits? Describe the problem and I'll tell you honestly whether I'm the right person for it — [info@namic.be](mailto:info@namic.be).

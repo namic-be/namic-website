@@ -39,4 +39,4 @@ For most of my work that means consulting: joining a team to build features, sor
 
 Alongside the client work, Namic is slowly becoming a product studio. [Not a Lottery](https://not-a-lottery.com) is the first of those experiments: a product I designed and built end to end, on my own. More are on the way.
 
-If that sounds like the kind of person you want on a problem, [send me an email](mailto:rafael.aubert@namic.be).
+If that sounds like the kind of person you want on a problem, [send me an email](mailto:info@namic.be).

@@ -5,7 +5,7 @@ description: "Java software engineering"
 banner:
   eyebrow: "Namic"
   title: "Java software engineering"
-  email: "rafael.aubert@namic.be"
+  email: "info@namic.be"
 
 services:
   enable: false
@@ -38,6 +38,6 @@ cta:
   enable: false
   title: "Have something to build?"
   subtitle: "Whether it's a Java system that needs a steady hand or a product idea looking for an engineer, I'd like to hear about it."
-  email: "rafael.aubert@namic.be"
+  email: "info@namic.be"
   button: "Email me"
 ---
